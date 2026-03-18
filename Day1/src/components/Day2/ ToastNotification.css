@@ -1,0 +1,26 @@
+.btn-wrapper {
+  display: flex;
+  gap: 10px;
+}
+
+.toast {
+  position: absolute;
+  right: 20px;
+  padding: 16px;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+}
+
+.success {
+  background-color: rgb(60, 171, 60);
+}
+.warning {
+  background-color: rgb(233, 233, 76);
+}
+.error {
+  background-color: rgb(191, 80, 80);
+}
+.info {
+  background-color: rgb(70, 70, 199);
+}
